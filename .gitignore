@@ -1,0 +1,16 @@
+/herencia
+/dist/
+*.test
+*.out
+coverage.*
+.DS_Store
+/.idea
+/.vscode
+
+# Shares, encrypted secrets and what they open are never committed.
+*.pdf
+*.age
+*.txt
+*.gpg
+*.asc
+*.key
