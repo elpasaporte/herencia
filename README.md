@@ -1,5 +1,7 @@
 # herencia
 
+![El Pasaporte logo: a passport with a key on its cover](https://raw.githubusercontent.com/elpasaporte/.github/main/brand/logo.svg)
+
 *Herencia* is Spanish for "inheritance": herencia gives the people you trust emergency access to your [gopass](https://github.com/gopasspw/gopass) password store. It splits a secret, such as the passphrase of the store's key or a [respaldo](https://github.com/elpasaporte/respaldo) recovery kit, into N shares with Shamir's secret sharing, prints each share as its own PDF with a QR code, and opens the secret again from any K of them.
 
 It is part of [elpasaporte](https://github.com/elpasaporte), a family of tools that bring a gopass store to every device.
