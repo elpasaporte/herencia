@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	codeberg.org/go-pdf/fpdf v0.12.0
 	filippo.io/age v1.4.0
-	github.com/boombuler/barcode v1.1.1
+	github.com/boombuler/barcode v1.2.0
 	github.com/carlmjohnson/versioninfo v0.22.5
 	github.com/makiuchi-d/gozxing v0.1.1
 	github.com/openbao/openbao/sdk/v2 v2.7.1
