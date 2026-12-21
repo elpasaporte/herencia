@@ -9,7 +9,7 @@ require (
 	github.com/carlmjohnson/versioninfo v0.22.5
 	github.com/makiuchi-d/gozxing v0.1.1
 	github.com/openbao/openbao/sdk/v2 v2.7.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.16.0
 )
 
 require (
